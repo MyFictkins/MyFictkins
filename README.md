@@ -6,6 +6,11 @@ ${\textsf{\color{#FF69B4} My Fictkins!}}$
 
 <div align="center">
 ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope when you see them, you think of me!}}$
+</p>
+
+<p align="left">
+ ${\textsf{\color{#}"Call me Haru."}}$
+</p>
 
 <p align="center">
 <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(16).jfif"/>
