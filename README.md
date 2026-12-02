@@ -4,7 +4,7 @@ ${\textsf{\color{#FF69B4} My Fictkins!}}$
 <div align="center">
 <img width="540" height="44" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/tumblr_463e92704db636e11302ce3e91c43e87_74099b8c_500.webp" />
 
-<div align="center">
+<p align="center">
 ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope when you see them, you think of me!}}$
 </p>
 
