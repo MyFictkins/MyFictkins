@@ -1,4 +1,4 @@
-<div align="center">
+<p align="center">
 ${\textsf{\color{#FF69B4} My Fictkins!}}$
 
 <div align="center">
