@@ -8,20 +8,16 @@ ${\textsf{\color{#FF69B4} My Fictkins!}}$
 ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope when you see them, you think of me!}}$
 </p>
 
-<p align="left">
- ${\textsf{\color{#}"Call me Haru."}}$
-</p>
-
 <p align="center">
 <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(16).jfif"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/511440.jpg"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/0392cf1d7e81b3620c06abe42fc3c950.jpg"/>
 </p>
 
-<div align="center">
+<p align="center">
 <img width="540" height="44" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/tumblr_463e92704db636e11302ce3e91c43e87_74099b8c_500.webp" />
 
-<div align="center">
+<p align="center">
 ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
 
 <p align="center">
@@ -33,7 +29,7 @@ ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
 <div align="center">
 <img width="540" height="44" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/tumblr_463e92704db636e11302ce3e91c43e87_74099b8c_500.webp" />
 
-<div align="center">
+<p align="center">
 ${\textsf{\color{#FF69B4} Regular kins!}}$
 
 <p align="center">
@@ -45,7 +41,7 @@ ${\textsf{\color{#FF69B4} Regular kins!}}$
 <div align="center">
 <img width="540" height="44" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/tumblr_463e92704db636e11302ce3e91c43e87_74099b8c_500.webp" />
 
-<div align="center">
+<p align="center">
 ${\textsf{\color{#FF69B4} Special Mention to Seiji and Isaac <3}}$
 
 <p align="center">
