@@ -27,6 +27,7 @@ ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(19).jfif"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/why-istaroth-choose-venti-v0-9gu6mrmq0c2g1.webp"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/feb9ff225111366048301ac34349c6fceb53814a/the-truth-is-that-sarvente-was-a-not-at-all-interesting-v0-74ohnaccb7od1.webp"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/9d10079a105005e424b6ae996ffdde01c6117eb7/veedw.webp"/>
 </p>
 
 <div align="center">
