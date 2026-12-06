@@ -10,7 +10,7 @@ ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope 
 
 <p align="center">
 <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(16).jfif"/>
- <img width="150" alt="image" src=""/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/573cf8dbebc5f16a3eebac9f2ed6e67284811c90/images%20(24).jfif"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/511440.jpg"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/0392cf1d7e81b3620c06abe42fc3c950.jpg"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/aae521c7266970110ad2f396c3d2e599b7b87e1e/773corsayisb1.jpg"/>
