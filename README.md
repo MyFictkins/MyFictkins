@@ -23,10 +23,9 @@ ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope 
 ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
 
 <p align="center">
-<img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(17).jfif"/>
+
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(19).jfif"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/why-istaroth-choose-venti-v0-9gu6mrmq0c2g1.webp"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/aae521c7266970110ad2f396c3d2e599b7b87e1e/Noelle_Holiday_Light_World.webp"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/feb9ff225111366048301ac34349c6fceb53814a/the-truth-is-that-sarvente-was-a-not-at-all-interesting-v0-74ohnaccb7od1.webp"/>
 </p>
 
@@ -40,6 +39,8 @@ ${\textsf{\color{#FF69B4} Regular kins!}}$
 <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/4kh90poq893d1.jpg"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(18).jfif"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/dl_miku-v4x.jpg"/>
+ <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(17).jfif"/>
+  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/aae521c7266970110ad2f396c3d2e599b7b87e1e/Noelle_Holiday_Light_World.webp"/>
 </p>
 
 <div align="center">
