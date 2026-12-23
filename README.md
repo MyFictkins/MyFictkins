@@ -9,11 +9,10 @@ ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope 
 </p>
 
 <p align="center">
-<img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(16).jfif"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/573cf8dbebc5f16a3eebac9f2ed6e67284811c90/images%20(24).jfif"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/511440.jpg"/>
-   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/0392cf1d7e81b3620c06abe42fc3c950.jpg"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/aae521c7266970110ad2f396c3d2e599b7b87e1e/773corsayisb1.jpg"/>
+<img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/0392cf1d7e81b3620c06abe42fc3c950.jpg"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(24).jfif"/>
+   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(16).jfif"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/e6a93825fb25e36257b18de8c79aa758560d9126/Screenshot%202026-12-22%20212846.png"/>
 </p>
 
 <p align="center">
@@ -24,12 +23,11 @@ ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
 
 <p align="center">
 
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(19).jfif"/>
-   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/why-istaroth-choose-venti-v0-9gu6mrmq0c2g1.webp"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/feb9ff225111366048301ac34349c6fceb53814a/the-truth-is-that-sarvente-was-a-not-at-all-interesting-v0-74ohnaccb7od1.webp"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/9d10079a105005e424b6ae996ffdde01c6117eb7/veedw.webp"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/882d7a28d66e4a8cbdb597641120a25fc8194f97/images%20(25).jfif"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/882d7a28d66e4a8cbdb597641120a25fc8194f97/images%20(26).jfif"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(25).jfif"/>
+   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/why-istaroth-choose-venti-v0-9gu6mrmq0c2g1.webp"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/773corsayisb1.jpg"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/511440.jpg"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/e6a93825fb25e36257b18de8c79aa758560d9126/Screenshot%202026-12-22%20212911.png"/>
 </p>
 
 <div align="center">
@@ -39,11 +37,11 @@ ${\textsf{\color{#FF69B4} Smaller Fictkins!}}$
 ${\textsf{\color{#FF69B4} Regular kins!}}$
 
 <p align="center">
-<img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/4kh90poq893d1.jpg"/>
-   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(18).jfif"/>
- <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/dl_miku-v4x.jpg"/>
- <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/8a790f2e10ff05cc478c2d7d2a2cd2e1057f7439/images%20(17).jfif"/>
-  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/aae521c7266970110ad2f396c3d2e599b7b87e1e/Noelle_Holiday_Light_World.webp"/>
+<img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(17).jfif"/>
+   <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(19).jfif"/>
+ <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(18).jfif"/>
+ <img width="136" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/Noelle_Holiday_Light_World.webp"/>
+  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/4kh90poq893d1.jpg"/>
 </p>
 
 <div align="center">
