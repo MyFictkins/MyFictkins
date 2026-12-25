@@ -13,7 +13,7 @@ ${\textsf{\color{#FF69B4} Heavy Fictkins! Doubles dni unless VERY close. I hope 
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(24).jfif"/>
    <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/0bbda92ad522255f153cf951fdc44615b1244ef1/images%20(16).jfif"/>
  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/e6a93825fb25e36257b18de8c79aa758560d9126/Screenshot%202026-12-22%20212846.png"/>
-  <img width="150" alt="image" src=""/>
+  <img width="150" alt="image" src="https://github.com/MyFictkins/MyFictkins/blob/120e626495449de4aea50cf0a98fb7394578e306/BotW_Mipha_Model.webp"/>
 </p>
 
 <p align="center">
